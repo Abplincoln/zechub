@@ -4,8 +4,8 @@
   "private": true,
   "description": "Privacy-preserving Zcash-based authentication SDK and platform",
   "scripts": {
-    "dev": "pnpm run --parallel --filter './apps/*' --filter './zingolib-service' dev",
-    "build": "pnpm run --filter './packages/*' build && pnpm run --filter './apps/*' --filter './zingolib-service' build",
+    "dev": "node init && pnpm run --parallel --filter './apps/*' --filter './zingolib-service' dev",
+    "build": "node init && pnpm run --filter './packages/*' build && pnpm run --filter './apps/*' --filter './zingolib-service' build",
     "test": "pnpm run --recursive test",
     "lint": "pnpm run --recursive lint",
     "clean": "pnpm run --recursive clean && rm -rf node_modules"

@@ -6,10 +6,10 @@
   "author": "",
   "license": "MIT",
   "scripts": {
-    "dev": "concurrently -k \"npm:dev:vite\" \"npm:dev:electron\"",
-    "dev:vite": "vite",
-    "dev:electron": "wait-on tcp:5173 && tsc -p electron/tsconfig.json && electron .",
-    "build": "tsc -p electron/tsconfig.json && vite build && electron-builder",
+    "dev": "node init && concurrently -k \"npm:dev:vite\" \"npm:dev:electron\"",
+    "dev:vite": "node init && vite",
+    "dev:electron": "node init && wait-on tcp:5173 && tsc -p electron/tsconfig.json && electron .",
+    "build": "node init && tsc -p electron/tsconfig.json && vite build && electron-builder",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev"
   },

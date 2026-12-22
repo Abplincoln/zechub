@@ -3,10 +3,10 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Steward guardian app — the approval moment. A guardian sees what they are signing and decides; the share never leaves the device.",
+  "description": "Steward guardian app \u2014 the approval moment. A guardian sees what they are signing and decides; the share never leaves the device.",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

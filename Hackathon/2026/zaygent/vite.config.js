@@ -10,4 +10,4 @@ export default defineConfig({
       'bedding-courier-related-greeting.trycloudflare.com'
     ]
   }
-})
+});

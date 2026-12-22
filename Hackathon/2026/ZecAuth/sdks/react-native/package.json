@@ -1,7 +1,7 @@
 {
   "name": "@zecauth/react-native",
   "version": "0.1.0",
-  "description": "ZecAuth SDK for React Native — Sign in with Zcash. Byte-compatible RedPallas + ZIP-32 auth-key crypto, deep-link & QR handling, and React hooks for building a ZecAuth-enabled wallet.",
+  "description": "ZecAuth SDK for React Native \u2014 Sign in with Zcash. Byte-compatible RedPallas + ZIP-32 auth-key crypto, deep-link & QR handling, and React hooks for building a ZecAuth-enabled wallet.",
   "license": "MIT",
   "type": "module",
   "main": "dist/index.cjs",
@@ -22,7 +22,7 @@
     "README.md"
   ],
   "scripts": {
-    "build": "tsup",
+    "build": "node init && tsup",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test test/*.test.ts",
     "test:vectors": "node --import tsx test/run-vectors.ts"
@@ -48,8 +48,12 @@
     "react-native": ">=0.74"
   },
   "peerDependenciesMeta": {
-    "react": { "optional": true },
-    "react-native": { "optional": true }
+    "react": {
+      "optional": true
+    },
+    "react-native": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

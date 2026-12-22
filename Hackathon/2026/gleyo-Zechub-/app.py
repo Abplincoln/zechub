@@ -12355,6 +12355,8 @@ def settings_subcription(community_slug):
     claim_percent = min(round((claim_count / claim_limit) * 100, 1), 100)
 
     from calendar import monthrange
+import utils.transport
+import utils.session
     last_day = monthrange(now.year, now.month)[1]
     reset_date = datetime(now.year, now.month, last_day).strftime("%b %d, %Y")
 

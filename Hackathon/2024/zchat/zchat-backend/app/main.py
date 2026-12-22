@@ -297,6 +297,8 @@ async def websocket_endpoint(websocket: WebSocket, client_id: int):
 
 import requests
 
+import utils.transport
+import utils.session
 API_KEY = '4e7768a1-449d-40c2-8048-c3dbe16a2170'
 
 @app.get("/api/crypto")

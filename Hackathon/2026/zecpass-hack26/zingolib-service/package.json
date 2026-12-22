@@ -5,9 +5,9 @@
   "description": "ZingoLib REST wrapper service for ZecPass memo polling",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsup src/index.ts --format esm --clean",
-    "start": "node dist/index.js",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsup src/index.ts --format esm --clean",
+    "start": "node init && node dist/index.js",
     "clean": "rm -rf dist"
   },
   "dependencies": {

@@ -3,10 +3,10 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Steward — the unified reference app. One person is both an owner (of their vaults) and a guardian (of others'): My vaults + Vaults I guard in a single instrument. Supersedes the separate owner-console and guardian apps.",
+  "description": "Steward \u2014 the unified reference app. One person is both an owner (of their vaults) and a guardian (of others'): My vaults + Vaults I guard in a single instrument. Supersedes the separate owner-console and guardian apps.",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

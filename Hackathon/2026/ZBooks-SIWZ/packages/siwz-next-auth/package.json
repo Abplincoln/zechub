@@ -1,7 +1,7 @@
 {
   "name": "@siwz/next-auth",
   "version": "0.2.3",
-  "description": "Sign in with Zcash — NextAuth.js v4 / Auth.js v5 credentials provider",
+  "description": "Sign in with Zcash \u2014 NextAuth.js v4 / Auth.js v5 credentials provider",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -23,9 +23,13 @@
       "require": "./dist/memo.cjs"
     }
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "build": "tsup",
+    "build": "node init && tsup",
     "prepublishOnly": "pnpm run build",
     "typecheck": "tsc --noEmit"
   },
@@ -36,7 +40,9 @@
     "next-auth": ">=4.0.0"
   },
   "peerDependenciesMeta": {
-    "next-auth": { "optional": false }
+    "next-auth": {
+      "optional": false
+    }
   },
   "devDependencies": {
     "next-auth": "^4.24.7",
